@@ -1,6 +1,6 @@
 %define	name	fvwm-icons
 %define	version	1.0
-%define release	11
+%define release	12
 
 Name:		%{name}
 Version:	%{version}
